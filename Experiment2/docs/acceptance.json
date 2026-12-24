@@ -1,0 +1,94 @@
+{
+  "incremental_papers": {
+    "added": 0,
+    "skipped": 50,
+    "errors": []
+  },
+  "incremental_images": {
+    "added": 0,
+    "skipped": 128,
+    "errors": []
+  },
+  "paper": [
+    {
+      "page": 5,
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "path": "data/library/1810.04805.pdf",
+      "text": "they involve single text or text pairs—by swapping out the appropriate inputs and outputs. For applications involving text pairs, a common pattern is to independently encode text p",
+      "similarity": 0.5789
+    },
+    {
+      "page": 2,
+      "path": "data/library/1706.03762.pdf",
+      "title": "Attention Is All You Need",
+      "text": "In this work we propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input ",
+      "similarity": 0.5593
+    },
+    {
+      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+      "page": 1,
+      "path": "data/library/2307.15818.pdf",
+      "text": "https://robotics-transformer2.github.io 2023-8-1 RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control Anthony Brohan, Noah Brown, Justice Carbajal, Yevgen ",
+      "similarity": 0.5483
+    },
+    {
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "page": 27,
+      "path": "data/library/2103.00020.pdf",
+      "text": "Learning Transferable Visual Models From Natural Language Supervision 27 & Bansal, 2019; Chen et al., 2019; Li et al., 2020b; Yu et al., 2020). This line of work focuses on richly ",
+      "similarity": 0.5411
+    },
+    {
+      "page": 1,
+      "path": "data/library/2005.14165.pdf",
+      "title": "Language Models are Few-Shot Learners",
+      "text": "Language Models are Few-Shot Learners Tom B. Brown∗ Benjamin Mann∗ Nick Ryder∗ Melanie Subbiah∗ Jared Kaplan† Prafulla Dhariwal Arvind Neelakantan Pranav Shyam Girish Sastry Amanda",
+      "similarity": 0.5398
+    }
+  ],
+  "image": [
+    {
+      "page": 0,
+      "title": "000000000599.jpg",
+      "path": "data/images/000000000599.jpg",
+      "text": "000000000599.jpg",
+      "similarity": 0.1041
+    },
+    {
+      "path": "data/images/000000000650.jpg",
+      "page": 0,
+      "title": "000000000650.jpg",
+      "text": "000000000650.jpg",
+      "similarity": 0.0857
+    },
+    {
+      "path": "data/images/000000000491.jpg",
+      "title": "000000000491.jpg",
+      "page": 0,
+      "text": "000000000491.jpg",
+      "similarity": 0.0804
+    },
+    {
+      "page": 0,
+      "title": "000000000136.jpg",
+      "path": "data/images/000000000136.jpg",
+      "text": "000000000136.jpg",
+      "similarity": 0.0793
+    },
+    {
+      "path": "data/images/000000000581.jpg",
+      "page": 0,
+      "title": "000000000581.jpg",
+      "text": "000000000581.jpg",
+      "similarity": 0.079
+    }
+  ],
+  "image_query": "data/images/000000000599.jpg",
+  "classify": [
+    {
+      "src": "data/library/1512.03385.pdf",
+      "dst": "data/library/CV/1512.03385.pdf",
+      "reason": "bge · 0.588"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "metrics": {
+    "Accuracy": 0.94,
+    "Macro-F1": 0.9235,
+    "平均 ms": 897.9
+  },
+  "confusion": [
+    [
+      10,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      4
+    ]
+  ],
+  "answer": {
+    "summary": "依据所给资料，可介绍如下：\n\n1. Transformer 是一种不依赖循环、完全依靠注意力机制来建立输入与输出之间全局依赖关系的模型架构。[1]\n2. 该架构允许显著更多的并行化，并能在较短训练时间后达到新的翻译质量水平。[1]\n3. 与使用卷积网络作为基本构建块、并行计算所有输入和输出位置隐藏表示的模型相比，Transformer 将关联任意两个输入或输出位置信号所需的操作数降为常数。[1]\n4. 这种常数操作数是以注意力加权位置平均导致有效分辨率降低为代价的，资料指出可用多头注意力（Multi-Head Attention）来抵消这一影响。[1]\n5. 资料还介绍了自注意力（Self-attention，或称 intra-attention）：它是一种将单个序列的不同位置相互关联、以计算该序列表示的注意力机制。[1]\n\n证据不足之处：所给资料只到 [1] 的“2 Background”部分，未包含 Transformer 编码器、解码器、前馈网络、位置编码等核心结构的具体说明，因此无法仅依据这些资料逐项介绍这些结构。",
+    "references": [
+      {
+        "title": "Attention Is All You Need",
+        "page": 2
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "arxiv": "1512.03385",
+      "title": "Deep Residual Learning for Image Recognition",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 959.83
+    },
+    {
+      "arxiv": "2010.11929",
+      "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 1213.74
+    },
+    {
+      "arxiv": "1506.02640",
+      "title": "You Only Look Once: Unified, Real-Time Object Detection",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 747.22
+    },
+    {
+      "arxiv": "2005.12872",
+      "title": "End-to-End Object Detection with Transformers",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 716.79
+    },
+    {
+      "arxiv": "1703.06870",
+      "title": "Mask R-CNN",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 986.87
+    },
+    {
+      "arxiv": "2111.06377",
+      "title": "Masked Autoencoders Are Scalable Vision Learners",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 736.8
+    },
+    {
+      "arxiv": "2304.07193",
+      "title": "DINOv2: Learning Robust Visual Features without Supervision",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 1085.64
+    },
+    {
+      "arxiv": "2508.10104",
+      "title": "DINOv3",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 723.83
+    },
+    {
+      "arxiv": "2304.02643",
+      "title": "Segment Anything",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 644.56
+    },
+    {
+      "arxiv": "2511.16719",
+      "title": "SAM 3: Segment Anything with Concepts",
+      "reference": "CV",
+      "prediction": "CV",
+      "milliseconds": 512.49
+    },
+    {
+      "arxiv": "1706.03762",
+      "title": "Attention Is All You Need",
+      "reference": "NLP",
+      "prediction": "NLP",
+      "milliseconds": 1257.41
+    },
+    {
+      "arxiv": "1810.04805",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "reference": "NLP",
+      "prediction": "NLP",
+      "milliseconds": 676.21
+    },
+    {
+      "arxiv": "2005.14165",
+      "title": "Language Models are Few-Shot Learners",
+      "reference": "NLP",
+      "prediction": "NLP",
+      "milliseconds": 678.54
+    },
+    {
+      "arxiv": "1908.10084",
+      "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+      "reference": "NLP",
+      "prediction": "NLP",
+      "milliseconds": 932.91
+    },
+    {
+      "arxiv": "2004.04906",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "reference": "NLP",
+      "prediction": "NLP",
+      "milliseconds": 765.67
+    },
+    {
+      "arxiv": "2005.11401",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "reference": "NLP",
+      "prediction": "NLP",
+      "milliseconds": 1058.45
+    },
+    {
+      "arxiv": "2407.21783",
+      "title": "The Llama 3 Herd of Models",
+      "reference": "NLP",
+      "prediction": "NLP",
+      "milliseconds": 880.18
+    },
+    {
+      "arxiv": "2501.12948",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "reference": "NLP",
+      "prediction": "RL",
+      "milliseconds": 636.94
+    },
+    {
+      "arxiv": "2505.09388",
+      "title": "Qwen3 Technical Report",
+      "reference": "NLP",
+      "prediction": "NLP",
+      "milliseconds": 956.9
+    },
+    {
+      "arxiv": "2606.19348",
+      "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+      "reference": "NLP",
+      "prediction": "NLP",
+      "milliseconds": 749.55
+    },
+    {
+      "arxiv": "2103.00020",
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 1058.68
+    },
+    {
+      "arxiv": "2201.12086",
+      "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 720.35
+    },
+    {
+      "arxiv": "2301.12597",
+      "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 886.46
+    },
+    {
+      "arxiv": "2204.14198",
+      "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 868.92
+    },
+    {
+      "arxiv": "2304.08485",
+      "title": "Visual Instruction Tuning",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 605.18
+    },
+    {
+      "arxiv": "2303.15343",
+      "title": "Sigmoid Loss for Language Image Pre-Training",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 632.22
+    },
+    {
+      "arxiv": "2311.06242",
+      "title": "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 651.88
+    },
+    {
+      "arxiv": "2303.08774",
+      "title": "GPT-4 Technical Report",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 680.38
+    },
+    {
+      "arxiv": "2502.14786",
+      "title": "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 770.68
+    },
+    {
+      "arxiv": "2511.21631",
+      "title": "Qwen3-VL Technical Report",
+      "reference": "Multimodal",
+      "prediction": "Multimodal",
+      "milliseconds": 1118.68
+    },
+    {
+      "arxiv": "1312.6114",
+      "title": "Auto-Encoding Variational Bayes",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 817.28
+    },
+    {
+      "arxiv": "1406.2661",
+      "title": "Generative Adversarial Networks",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 1232.56
+    },
+    {
+      "arxiv": "2006.11239",
+      "title": "Denoising Diffusion Probabilistic Models",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 1225.78
+    },
+    {
+      "arxiv": "2010.02502",
+      "title": "Denoising Diffusion Implicit Models",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 572.81
+    },
+    {
+      "arxiv": "2112.10752",
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 1557.21
+    },
+    {
+      "arxiv": "2212.09748",
+      "title": "Scalable Diffusion Models with Transformers",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 1291.39
+    },
+    {
+      "arxiv": "2210.02747",
+      "title": "Flow Matching for Generative Modeling",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 743.61
+    },
+    {
+      "arxiv": "2209.03003",
+      "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 1071.81
+    },
+    {
+      "arxiv": "2503.20314",
+      "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 1283.11
+    },
+    {
+      "arxiv": "2607.19064",
+      "title": "Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing",
+      "reference": "Generative",
+      "prediction": "Generative",
+      "milliseconds": 1471.61
+    },
+    {
+      "arxiv": "1312.5602",
+      "title": "Playing Atari with Deep Reinforcement Learning",
+      "reference": "RL",
+      "prediction": "RL",
+      "milliseconds": 1300.32
+    },
+    {
+      "arxiv": "1707.06347",
+      "title": "Proximal Policy Optimization Algorithms",
+      "reference": "RL",
+      "prediction": "RL",
+      "milliseconds": 1228.47
+    },
+    {
+      "arxiv": "1801.01290",
+      "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+      "reference": "RL",
+      "prediction": "RL",
+      "milliseconds": 712.41
+    },
+    {
+      "arxiv": "1803.10122",
+      "title": "World Models",
+      "reference": "RL",
+      "prediction": "RL",
+      "milliseconds": 745.15
+    },
+    {
+      "arxiv": "2307.15818",
+      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+      "reference": "Embodied_AI",
+      "prediction": "Embodied_AI",
+      "milliseconds": 868.19
+    },
+    {
+      "arxiv": "2406.09246",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "reference": "Embodied_AI",
+      "prediction": "Embodied_AI",
+      "milliseconds": 810.01
+    },
+    {
+      "arxiv": "2410.24164",
+      "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+      "reference": "Embodied_AI",
+      "prediction": "Embodied_AI",
+      "milliseconds": 913.75
+    },
+    {
+      "arxiv": "2506.09985",
+      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+      "reference": "Embodied_AI",
+      "prediction": "Multimodal",
+      "milliseconds": 695.59
+    },
+    {
+      "arxiv": "2603.14482",
+      "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+      "reference": "Embodied_AI",
+      "prediction": "CV",
+      "milliseconds": 763.7
+    },
+    {
+      "arxiv": "2605.30280",
+      "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+      "reference": "Embodied_AI",
+      "prediction": "Embodied_AI",
+      "milliseconds": 676.99
+    }
+  ]
+}

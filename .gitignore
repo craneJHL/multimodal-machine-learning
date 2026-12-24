@@ -1,0 +1,9 @@
+.env
+.env.*
+.access
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+*.log
+models/
